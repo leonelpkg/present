@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Inter",sans-serif;
+    background:#000;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* BACKGROUND */
+.background{
+    position:fixed;
+    inset:0;
+    background:url("img/capa.jpg") center/cover;
+    filter:blur(40px);
+    transform:scale(1.2);
+    z-index:-2;
+}
+
+.background::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.6);
+}
+
+/* APP */
+.app{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding: 45px;
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    margin-bottom:0px;
+}
+
+.heart{
+    font-size:20px;
+}
+
+.header p{
+    font-size:12px;
+    color:#ccc;
+}
+
+.header small{
+    font-size:18px;
+    color:#ffffff;
+}
+
+/* CAPA */
+.album img{
+    width:230px;
+    height:230px;
+    border-radius:15px;
+    margin-top:15px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.9);
+    transition:.4s;
+}
+
+/* INFO */
+.info{
+    text-align:center;
+    margin-top:12px;
+}
+
+.info h1{
+    font-size:22px;
+}
+
+.info p{
+    color:#aaa;
+    margin-top:0px;
+}
+
+/* LETRA */
+.lyrics{
+    flex:1;
+    width:100%;
+    margin-top:20px;
+    overflow:hidden;
+    text-align:center;
+}
+
+.lyrics p{
+    color:#666;
+    font-size:20px;
+    line-height:35px;
+    transition:.3s;
+}
+
+.lyrics p.active{
+    color:#fff;
+    font-size:20px;
+    font-weight:1000;
+}
+
+/* PLAYER */
+.player{
+    width:100%;
+    margin-top:10px;
+}
+
+#progress{
+    width:100%;
+    accent-color:#fff;
+}
+
+.time{
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:#aaa;
+    margin-top:1px;
+}
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:1px;
+}
+
+.controls button{
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:20%;
+    font-size:20px;
+    cursor:pointer;
+    background:#fff;
+    color:#000;
+}
+
+.controls button:hover{
+    transform:scale(1.1);
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LovePlayer ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background"></div>
+
+    <!-- APP -->
+    <main class="app">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <span class="heart">❤</span>
+
+            <p id="title">Para Você</p>
+
+            <small id="artist">Aline❤️/Amor da minha vida</small>
+
+        </header>
+
+        <!-- CAPA -->
+        <section class="album">
+
+            <img id="cover" src="img/capa.jpg" alt="capa">
+
+        </section>    
+
+        <!-- INFO -->
+        <section class="info">
+
+            <h1 id="musicTitle">CICADA</h1>
+
+            <p id="musicSubtitle">Good-kid</p>
+
+        </section>
+
+        <!-- LETRA -->
+        <section class="lyrics" id="lyrics"></section>
+
+        <!-- PLAYER -->
+        <section class="player">
+
+            <audio id="player" preload="metadata">
+
+                <source src="music/musica.mp3" type="audio/mpeg">
+
+            </audio>
+
+            <input id="progress" type="range" min="0" value="0">
+
+            <div class="time">
+
+                <span id="currentTime">0:00</span>
+
+                <span id="duration">2:46</span>
+
+            </div>
+
+            <div class="controls">
+
+                <button id="play">▶</button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
